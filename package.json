@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-risk-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:web & npm run dev:api",
+    "dev:web": "cd web && npm run dev",
+    "dev:api": "cd api/PortfolioRisk.Api && dotnet run",
+    "start": "npm run dev"
+  },
+  "description": "Portfolio Risk Application - Web + API"
+}

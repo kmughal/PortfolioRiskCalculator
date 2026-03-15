@@ -1,0 +1,6 @@
+@StressTestApi_HostAddress = http://localhost:5100
+
+GET {{StressTestApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

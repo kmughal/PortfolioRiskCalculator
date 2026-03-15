@@ -1,0 +1,4 @@
+Loan_ID,Port_ID,OriginalLoanAmount,OutstandingAmount,CollateralValue,CreditRating
+1,1,100000,90000,95000,AA
+2,1,200000,180000,190000,BBB
+3,2,150000,140000,145000,A
